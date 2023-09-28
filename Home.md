@@ -1,4 +1,4 @@
-# Amethyst: AOML Metagenomics Workflow
+# Amethyst: AOML Metagenomics Workflow Wiki
 
 [Insert overview figure]
 
