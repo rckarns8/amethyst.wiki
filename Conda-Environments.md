@@ -1,5 +1,5 @@
 # 0. Conda environments
-A separate environment is used for each section of the workflow. Environments can be user-created or shared.
+A separate environment is used for each section of the workflow. These environments must be created or shared from another user before running the workflow. 
 
 ## 0.1. Sequence QC and trimming
 fastqc,
