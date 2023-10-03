@@ -1,5 +1,5 @@
 # 0. Conda environments
-A separate environment is used for each section of the workflow. Environments can be user-created or shared (e.g., conda activate /home/cns.local/luke.thompson/miniconda3/envs/mg-qc).
+A separate environment is used for each section of the workflow. Environments can be user-created or shared.
 
 ## 0.1. Sequence QC and trimming
 fastqc,
