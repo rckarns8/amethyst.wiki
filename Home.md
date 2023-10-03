@@ -1,3 +1,7 @@
+
+![amethyst_banner](https://github.com/rckarns8/amethyst/assets/42095420/5df153ef-6c1e-47c5-b4d1-a627c624e975)
+
+
 # Amethyst Wiki
 
 [Insert overview figure]
