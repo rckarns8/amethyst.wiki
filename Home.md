@@ -24,4 +24,4 @@ On-demand commands mean that only the commands required for output files not yet
 
 
 ## How do I get started?
-If this is your first time using Amethyst or Snakemake, you may want to browse through the [Wiki](https://github.com/aomlomics/amethyst/wiki) for a detailed walkthrough. Additional resources include a [Youtube tutorial](https://www.youtube.com/watch?v=eeJehUYVsHM) and accompanying [slide deck](https://docs.google.com/presentation/d/1M1K07FP3U3_xJcQlq6bcXXz0sisQwYII) If you want to get started right away, check out the Quick Start below.
+If this is your first time using Amethyst or Snakemake, you may want to browse through the [Wiki](https://github.com/aomlomics/amethyst/wiki) for a detailed walkthrough. Additional resources include a [Youtube tutorial](https://www.youtube.com/watch?v=eeJehUYVsHM) and accompanying [slide deck](https://docs.google.com/presentation/d/1M1K07FP3U3_xJcQlq6bcXXz0sisQwYII) If you want to get started right away, check out the Quick Start page.
